@@ -73,7 +73,7 @@ login-page/
 
 1. Clone o repositório:
 ```bash
-git clone https://github.com/seu-usuario/login-page.git
+git clone https://github.com/guilherme-ed/login-page.git
 ```
 
 2. Abra o arquivo `index.html` no navegador — não precisa de servidor!
